@@ -28,40 +28,40 @@ Stated in: `add_furniture`.
 
 KITCHENS: kitchen_counter is ONE continuous run against a wall — set width_m to the full length (e.g. 3.20) instead of stacking several counters.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.slots`.
 
 ## Rule 5
 
 Any slot takes w, its width along the run in meters (0.30..1.20, default 0.60 — real openings come in 0.45 / 0.60 / 0.90), and two neighbours that do not both fit share the gap between their centers instead of overlapping.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.slots`.
 
 ## Rule 6
 
 A column takes appliance:"fridge" for a PANELLED fridge — a tall unit with the fridge inside, which is not the same as the free-standing kind "fridge" piece.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.slots`.
 
 ## Rule 7
 
 Uppers hang OVER the base units (0.35 m deep against the wall, drawn dashed) so they may share a position with them, but never put one over a column or a fridge, and never across a window.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.slots`.
 
 ## Rule 8
 
 Free-standing appliances — fridge, dishwasher, microwave, washing_machine, dryer — are their own pieces IN LINE with the run (same wall, same depth) or in the laundry room; never on top of the counter, never floating in the middle of the room.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.slots`.
 
 ## Rule 9
 
 TABLES: table_dining and table_round COME WITH CHAIRS automatically, sized to the table — do NOT place chair pieces around a table (kind "chair" is for desks and standalone seats).
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.chairs`.
 
 ## Rule 10
 
 Draw like an architect: a closed outline plus a few interior lines, not a rendering.
 
-Stated in: `add_furniture`.
+Stated in: `add_furniture.items.custom_path`.

@@ -27,6 +27,8 @@ Four rooms have a composer on the server that lays the whole room out in one cal
 - No desk in a bedroom unless the user asked for one (`desk: true`).
 - Dining table: sized to the room and the household (`seats` when the user said how many they are), not the small 1.50 x 0.90 one by default.
 - A studio (one room, several uses) is furnished piece by piece with `add_furniture`: the composers do not coordinate inside a single room.
+- A built-in wardrobe (in a niche between two partitions) is a wardrobe with `built_in: true`: send `against_wall` and a point inside the niche, and the server fits it from the face of one partition to the face of the other, keeps a `depth_m` you send or takes the depth of the niche, and says what it measured. Under 0.30 m wide it is refused with the measure. It is then construction: it carries a phase like a wall and does not follow the walls when they move.
+- In a renovation, every piece can carry `phase`: `"inicial"` (there today and stays), `"derribo"` (there today and removed, such as the bathtub that comes out) or `"nueva"` (arrives with the works, the default). A `"derribo"` piece is not part of the final state: `describe_plan` and `validate_plan` leave it out, and `view_plan` draws it in the `"initial"` and `"demolition"` views and not in `"final"`.
 
 ## What a good result looks like
 

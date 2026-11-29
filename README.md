@@ -31,6 +31,13 @@ These are design criteria for drawing with 4Lines. They do not replace the proje
 
 Ask Claude for a plan in your own words: "a 90 m2 flat with three bedrooms and two bathrooms", "furnish this bedroom", "move the kitchen to the living room", "is this plan any good?". Claude draws on a 4Lines draft, checks the result with the server's own measurements, shows you the drawing and gives you a link to open the plan in the 4Lines editor, where you can keep editing it, save it to your account and render it.
 
+Besides walls, doors, windows, rooms and furniture, a draft takes what a drawing for a client or a builder needs:
+
+- **Dimensions** (`add_dimensions`): single dimensions and chained runs along a wall face, measured by the server, with the line where you ask for it.
+- **Annotations** (`add_lines`, `add_annotations`): lines and texts on the drawing, edited or removed with `update_annotation` and `delete_annotation`.
+- **Openings in the floor slab** (`add_slab_opening`, `delete_slab_opening`): a services shaft, a stair well or a double height, from 0.10 x 0.10 m; the plan reads them back in `slab_openings` and the drawing hatches them.
+- **Renovation phases**: walls, openings and furniture carry a phase (there today, demolished, new), and `view_plan` draws the existing state, the demolition plan or the final state with `view: "initial"`, `"demolition"` or `"final"`.
+
 ## Connector
 
 `.mcp.json` points at `https://mcp.4lines.ai/mcp/drafts`, the drafting tools of the 4Lines MCP server. It needs no account: each plan is an anonymous draft. Documentation: https://4lines.ai/mcp/claude/
