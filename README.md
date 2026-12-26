@@ -1,18 +1,37 @@
-# 4Lines for Claude
+# 4Lines MCP
 
-Draw architectural floor plans with Claude: lay out a home, furnish its rooms, remodel a plan someone gives you and review a plan the way an architect would. The plugin bundles the 4Lines connector with four skills that carry the order of work, the defaults and the design rules the 4Lines server applies.
+The 4Lines connector and its design skills, for Claude and any other assistant that speaks MCP. The server itself is hosted at `mcp.4lines.ai`; this repository holds the plugin that connects to it.
+
+With it, your assistant draws architectural floor plans: it lays out a home, furnishes its rooms, remodels a plan you give it and reviews a plan the way an architect would. Four skills carry the order of work, the defaults and the design rules the 4Lines server applies.
 
 The design rules in this package were calibrated with the help and collaboration of Sergi Pujadó Soler, Architect.
 
 ## Install
 
-In Claude Code:
+### Claude Code
 
 ```
-/plugin install 4lines --marketplace 4lines-ai/4lines-claude
+/plugin install 4lines --marketplace 4lines-ai/4lines-mcp
 ```
 
-Or in two steps: `/plugin marketplace add 4lines-ai/4lines-claude`, then `/plugin install 4lines@4lines`. Once it is listed in the Claude directory, it is added on claude.ai and in Cowork from there.
+Or in two steps: `/plugin marketplace add 4lines-ai/4lines-mcp`, then `/plugin install 4lines@4lines`. Once it is listed in the Claude directory, it is added on claude.ai and in Cowork from there.
+
+### Codex
+
+```
+codex plugin marketplace add 4lines-ai/4lines-mcp
+codex plugin add 4lines@4lines
+```
+
+### Other assistants
+
+Add a remote MCP server (Streamable HTTP, no account or key) with this address:
+
+```
+https://mcp.4lines.ai/mcp/drafts
+```
+
+That is enough to draw. If your assistant also reads skills in the `SKILL.md` format, copy the folders in `skills/` to the place where it looks for them.
 
 ## Skills
 
@@ -29,7 +48,7 @@ These are design criteria for drawing with 4Lines. They do not replace the proje
 
 ## Use it
 
-Ask Claude for a plan in your own words: "a 90 m2 flat with three bedrooms and two bathrooms", "furnish this bedroom", "move the kitchen to the living room", "is this plan any good?". Claude draws on a 4Lines draft, checks the result with the server's own measurements, shows you the drawing and gives you a link to open the plan in the 4Lines editor, where you can keep editing it, save it to your account and render it.
+Ask your assistant for a plan in your own words: "a 90 m2 flat with three bedrooms and two bathrooms", "furnish this bedroom", "move the kitchen to the living room", "is this plan any good?". It draws on a 4Lines draft, checks the result with the server's own measurements, shows you the drawing and gives you a link to open the plan in the 4Lines editor, where you can keep editing it, save it to your account and render it.
 
 Besides walls, doors, windows, rooms and furniture, a draft takes what a drawing for a client or a builder needs:
 
@@ -40,11 +59,11 @@ Besides walls, doors, windows, rooms and furniture, a draft takes what a drawing
 
 ## Connector
 
-`.mcp.json` points at `https://mcp.4lines.ai/mcp/drafts`, the drafting tools of the 4Lines MCP server. It needs no account: each plan is an anonymous draft. Documentation: https://4lines.ai/mcp/claude/
+`.mcp.json` points at `https://mcp.4lines.ai/mcp/drafts`, the drafting tools of the 4Lines MCP server. It needs no account: each plan is an anonymous draft. Documentation: https://4lines.ai/mcp/ and, for Claude, https://4lines.ai/mcp/claude/
 
 ## Data
 
-What Claude sends to mcp.4lines.ai is the plan itself: walls, doors, windows, room names, furniture and cameras, plus the room program when the layout engine is used. An unclaimed draft lives on 4Lines servers for seven days, renewed every time a tool touches it; opening the link and saving the plan to a 4Lines account is what keeps it. The plugin runs nothing on your computer and stores nothing itself. Privacy policy: https://4lines.ai/legal/mcp-privacy
+What your assistant sends to mcp.4lines.ai is the plan itself: walls, doors, windows, room names, furniture and cameras, plus the room program when the layout engine is used. An unclaimed draft lives on 4Lines servers for seven days, renewed every time a tool touches it; opening the link and saving the plan to a 4Lines account is what keeps it. The plugin runs nothing on your computer and stores nothing itself. Privacy policy: https://4lines.ai/legal/mcp-privacy
 
 ## Help and license
 

@@ -8,25 +8,25 @@ These rules are word for word what the 4Lines server states in the places named 
 
 ## Rule 1
 
-LAY OUT THE DWELLING AS NEUFERT WOULD, OR BETTER, leaning modern: an open day zone (living, dining, kitchen), the least corridor possible and rooms of good proportions.
+LAY OUT THE DWELLING AS NEUFERT WOULD, OR BETTER, leaning modern: start from the brief, who lives there, light and what is fixed, weigh different organizations and draw well-proportioned rooms for this home.
 
 Stated in: `apply_plan_json`.
 
 ## Rule 2
 
-WALK IT FROM THE FRONT DOOR: the entry is the head of the hallway, ONE circulation that reaches every bedroom and bathroom without crossing the living room, and the day zone hangs off it — open, or behind wide sliding doors. The hallway ends at the last door it serves: the floor it would run past belongs to the room at its end.
+WALK IT FROM THE FRONT DOOR, furnished: bedrooms and bathrooms are usually reached without crossing the middle of the living room (a very small flat can be the exception). To optimize space, keep circulation and routes short: group doors, and the hallway ends in a room (main bedroom or bathroom). Cross large rooms along one side; with generous space, use it in balance.
 
 Stated in: `apply_plan_json`.
 
 ## Rule 3
 
-Bedrooms together, wet rooms back to back, one door between two rooms.
+Separate entry and hallway are each optional; bedrooms together or apart as needed, wet rooms back to back when it costs nothing, one door between two rooms.
 
 Stated in: `apply_plan_json`.
 
 ## Rule 4
 
-Rooms read as rectangles about 1.2-1.7 times longer than wide: one far longer than that says a partition is in the wrong place.
+Rooms usually read well at 1.2-1.7:1 proportions; a longer room is not an automatic fault: check usability, daylight and layout before moving a partition (e.g. a gallery or kitchen-dining bar).
 
 Stated in: `apply_plan_json`.
 
@@ -38,19 +38,19 @@ Stated in: `apply_plan_json`.
 
 ## Rule 6
 
-Spare area goes to the day zone and the bedrooms, never to corridors or to stretch a bathroom.
+Spare area normally goes to day zone and bedrooms in balance rather than empty corridors or a stretched bathroom, keeping circulation that earns its floor (storage, light, views, privacy).
 
 Stated in: `apply_plan_json`.
 
 ## Rule 7
 
-MEASURES ARE FLOORS, NOT TARGETS: corridors, and the clear floor IN FRONT OF every door, never under 0.90 m; door leaf 0.80 m. Draw ABOVE the minimums, not AT them: a room drawn exactly at its floor has nothing to give when the room beside it needs 10 cm, and what gets eaten is always the passage.
+DRAW WITH ARCHITECTURAL QUALITY: usual measures (hallway ~1.00 m clear, door leaf 0.80 m), and minimums (0.90 m hallway or clear floor IN FRONT OF a door; validate_plan warns below it) only where tight. Drawing at the minimum leaves no 10 cm margin when an adjacent room needs it, eating the passage.
 
 Stated in: `apply_plan_json`.
 
 ## Rule 8
 
-validate_plan measures the floors; only view_plan shows you the route, so look at a new layout and walk it from the front door before you furnish it.
+validate_plan measures minimums; inspect layout and routes during editing with validate_plan (include_preview:true), describe_plan and measure, and show the user the finished plan with view_plan.
 
 Stated in: `apply_plan_json`.
 
@@ -74,6 +74,6 @@ Stated in: `get_capabilities.furnishing_guide.general`.
 
 ## Rule 12
 
-Keep 0.90 m of clean passage; wardrobe or bench on the side clear of the door swing. When the dwelling is tight on area, the entry can open STRAIGHT into the living-dining-kitchen — the day zone absorbs the entrance instead of a dedicated hall. AND ON A PLAN ALREADY DRAWN, not just a fresh one: if the day zone is cramped while a dedicated entry or hall beside it holds floor, delete_wall on that partition plus delete_room on the label it leaves behind is the right correction — say what you removed and what the day zone gained. An interior partition needs no permission; a FACADE wall does.
+Keep 0.90 m of clean passage; wardrobe or bench on the side clear of the door swing. When the dwelling is tight on area, the entry can open STRAIGHT into the living-dining-kitchen — the day zone absorbs the entrance instead of a dedicated hall. On a plan already drawn, when the day zone is cramped beside a dedicated entry or hall and the brief authorizes reworking unlocked interior partitions: in a phased renovation mark that partition phase:"derribo" with update_wall and update only affected final-state room labels (preserving the initial survey and its hosted openings); on an unphased plan or drawing correction use delete_wall and delete_room on the label left behind — report what changed and what the day zone gained. Propose partition changes outside the brief without executing them; a FACADE wall or locked element always requires explicit permission.
 
 Stated in: `get_capabilities.furnishing_guide.entry`.
