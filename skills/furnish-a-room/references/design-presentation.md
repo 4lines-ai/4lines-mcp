@@ -16,9 +16,9 @@ Covers the bounded 2 to 3 round visual review loop using `validate_plan` with `i
 ## When to call `view_plan`
 
 - On hosts that render interactive apps, every `view_plan` call adds a new viewer card to the conversation, while an already open viewer updates live as saved changes land.
-- The user does not see the picture of `validate_plan`: an answer that draws or changes a plan ends with one `view_plan`, also when a viewer is open further up in the conversation.
+- The user does not see the picture of `validate_plan`: an answer that draws or changes a plan ends with one `view_plan` with `annotate: []` (the clean drawing), also when a viewer is open further up in the conversation.
 - Reserve `view_plan` for: (1) showing the user a meaningful milestone or the finished plan, (2) a close-up inspection of one complex room or zone via `room_id` or `box_m`, or (3) presenting distinct renovation views (`view: "initial"`, `"demolition"` or `"final"`).
-- Use `annotate: ["ids"]` or `["ids", "dimensions"]` while diagnosing which wall or opening to edit; use `annotate: ["tags"]` when presenting furnished rooms or close-ups so piece kinds and sizes are readable; omit heavy ID clutter on the final presentation view.
+- By default the picture carries the short code of each element (W3, F42) and a grid in meters: use a code wherever an id is asked for. When the codes would overlap only the walls carry theirs, and the answer says which families are missing: ask for one with `codes: ["furniture"]`, frame a room with `room_id`, or ask `query_plan` what is at a point. `annotate: ["tags"]` writes piece kinds and sizes; the final presentation view goes clean, with `annotate: []`.
 
 ## Views, annotations and cameras
 

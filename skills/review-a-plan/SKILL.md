@@ -16,12 +16,12 @@ A review reads the plan with the server's measurements, not by eye: the server c
    - `kind: "clearance"` on a piece or a door: the free space on each side, the leaf sweep and the 0.60 m passage strip of the doorway;
    - `kind: "distance"` between two elements; `kind: "fits"` for where a piece of a given size stands.
 4. **Look.** `view_plan` with `annotate: ["tags"]` writes the kind and size of every piece and every opening on the drawing; with `room_id` (or `box_m`) it returns a close-up of one room.
-5. **Judge against the rules** in `references/` together with `references/architectural-design.md` and `references/design-critique.md`, room by room, and report in the words of the trade, giving measurements only when verified. When the user wants the fixes applied, apply them, run `validate_plan` again and show the corrected plan with one `view_plan` (see `references/design-presentation.md`).
+5. **Judge against the rules** in `references/` together with `references/architectural-design.md` and `references/design-critique.md`, room by room, and report in the words of the trade, giving measurements only when verified. When the user wants the fixes applied, apply them, run `validate_plan` again and show the corrected plan with one `view_plan` with `annotate: []` (see `references/design-presentation.md`).
 
 ## Interactive viewer and previews
 
 - On hosts that show interactive apps, every `view_plan` call adds another viewer card to the conversation, and a viewer already open follows the plan's saved changes live.
-- The picture of `validate_plan` is for you: the user does not see it. End an answer that draws or changes a plan with one `view_plan`, which is what shows it to them.
+- The picture of `validate_plan` is for you: the user does not see it. End an answer that draws or changes a plan with one `view_plan` with `annotate: []`, which is what shows it to them.
 - Use `validate_plan` with `include_preview: true` to inspect the drawing along the way in a bounded 2 to 3 round visual review loop without opening another viewer card, and reserve `view_plan` for meaningful milestones, close-ups (`room_id` or `box_m`), renovation phase views and the final look (see `references/design-presentation.md`).
 - Inspect the rendered preview honestly: do not claim a preview looks clean if a preview was not requested, failed to render, or was not returned by the client — state clearly what was and was not checked visually.
 - **Render previews require explicit consent:** When the connected profile exposes photorealistic render previews and a camera exists, you may offer one, and run it only if the user asks or accepts — never auto-run a render while validating or editing.
