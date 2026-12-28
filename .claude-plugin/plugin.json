@@ -1,11 +1,15 @@
 {
   "name": "4lines",
   "displayName": "4Lines",
-  "version": "0.3.0",
-  "description": "Draw, furnish, remodel and review architectural floor plans with the 4Lines connector, following the design rules of a practising architect: circulation from the front door, standard room sizes, fitted kitchens, linear bathrooms, bedrooms with their wardrobe and living rooms around a focal point.",
+  "version": "0.4.0",
+  "description": "Draw, furnish, remodel and review architectural floor plans with the 4Lines connector, as drafts that need no account or on the plans saved in yours. It follows the design rules of a practising architect: circulation from the front door, standard room sizes, fitted kitchens, linear bathrooms, bedrooms with their wardrobe and living rooms around a focal point.",
   "author": { "name": "4Lines", "url": "https://4lines.ai" },
   "homepage": "https://4lines.ai",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://4lines.ai/mcp/claude/",
+  "supportUrl": "https://4lines.ai/mcp/#mcp-support",
   "license": "MIT",
   "privacyPolicyUrl": "https://4lines.ai/legal/mcp-privacy",
+  "termsOfServiceUrl": "https://4lines.ai/legal/terms/",
   "keywords": ["architecture", "floor plan", "interior design", "furniture layout", "renovation"]
 }

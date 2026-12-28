@@ -24,11 +24,11 @@ Covers the bounded 2 to 3 round visual review loop using `validate_plan` with `i
 
 - For renovation plans, check and present the states the user cares about: `"initial"` for the existing survey, `"demolition"` for what comes down and what is built, and `"final"` for the completed layout.
 - For measured sketches or deliverables, place clean exterior and room dimensions with `add_dimensions` and brief numbered tags or notes with `add_annotations`, keeping each label in the view it was made for.
-- For new homes or major remodels, place one camera inside the main room with `place_camera` aimed across the space (adjusted with `move_camera` if needed) so the user can step straight into a 3D view or render in the editor.
+- A camera is a point of view saved with the plan, and a plan is complete without one. When the user wants the view of a room, `place_camera` puts it inside, aimed across the space, and `move_camera` adjusts it.
 
 ## Professional delivery
 
 - Write in the user's language in clear, plain architectural terms; keep raw element IDs, internal coordinates and JSON payloads out of the visible answer.
 - Summarize the essentials in one concise pass: layout approach chosen (direct design or ranked alternatives) and, for a new home, the main organization choice with what it gained and gave up, requested area versus measured BUILT and usable areas (explaining what each figure sums when patios, terraces or excluded areas are present), room-by-room highlights or changes (for remodels, which wall moved and which rooms grew or shrank), and how the plan meets the brief.
 - Be transparent about any assumption you made (for example orientation or wall thickness), any requested item that could not fit as asked (absorbed or unplaceable rooms, tight clearances), or any tool check unavailable in the client.
-- When delivering a claimable draft, close with one clear link using `claim_url` so the user can open, save and continue editing the plan in 4Lines; if working on a saved plan on an account session where a project link is available, share that link instead (never invent a link when none was returned).
+- When delivering a claimable draft, close with one clear link using `claim_url`: it opens the draft in the 4Lines editor, live, where it can be saved to an account; to go on with the saved plan, connect with that same account; if working on a saved plan on an account session where a project link is available, share that link instead (never invent a link when none was returned).

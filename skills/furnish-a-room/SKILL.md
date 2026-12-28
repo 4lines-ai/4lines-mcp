@@ -28,7 +28,6 @@ Four rooms have a composer on the server that lays the whole room out in one cal
 - The picture of `validate_plan` is for you: the user does not see it. End an answer that draws or changes a plan with one `view_plan` with `annotate: []`, which is what shows it to them.
 - Use `validate_plan` with `include_preview: true` to inspect the drawing along the way in a bounded 2 to 3 round visual review loop without opening another viewer card, and reserve `view_plan` for meaningful milestones, close-ups (`room_id` or `box_m`), renovation phase views and the final look (see `references/design-presentation.md`).
 - Inspect the rendered preview honestly: do not claim a preview looks clean if a preview was not requested, failed to render, or was not returned by the client — state clearly what was and was not checked visually.
-- **Render previews require explicit consent:** When the connected profile exposes photorealistic render previews and a camera exists, you may offer one, and run it only if the user asks or accepts — never auto-run a render while validating or editing.
 
 ## Defaults
 
