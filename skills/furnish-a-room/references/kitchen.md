@@ -8,7 +8,7 @@ These rules are word for word what the 4Lines server states in the places named 
 
 ## Rule 1
 
-It lays out every layout the room allows — a straight run on each wall, an L at each free corner, a U, a run with an island in front, a run closed by a peninsula — composes each one and scores them: the sink under a window, the work triangle opening across a corner, worktop length, 1.00-1.20 m of passage between fronts, no door or window forced to move, nothing collided with, no fridge or tall unit in front of a window, and the room left for the dining table in front of the run.
+It lays out every layout the room allows — a straight run on each wall, an L at each free corner, a U, a run with an island in front, a run closed by a peninsula — composes each one and scores them: the sink under a window, the work triangle opening across a corner, countertop length, 1.00-1.20 m of passage between fronts, no door or window forced to move, nothing collided with, no fridge or tall unit in front of a window, and the room left for the dining table in front of the run.
 
 Stated in: `design_kitchen`.
 
@@ -20,19 +20,19 @@ Stated in: `design_kitchen`.
 
 ## Rule 3
 
-WHAT IT WORKS OUT FOR YOU on any wall: how much of it is really free — it stops at the partitions, never runs across a door AND never leaves the room — the 60 cm modules counted from the corner, the sink on the module under the window, the hob clear of the inside corner and of the fridge, the dishwasher next to the sink, and the fridge at one END of the run so the worktop stays in one piece.
+WHAT IT WORKS OUT FOR YOU on any wall: how much of it is really free — it stops at the partitions, never runs across a door AND never leaves the room — the 60 cm modules counted from the corner, the sink on the module under the window, the cooktop clear of the inside corner and of the fridge, the dishwasher next to the sink, and the fridge at one END of the run so the countertop stays in one piece.
 
 Stated in: `design_kitchen`.
 
 ## Rule 4
 
-THE DINING TABLE COMES WITH THE KITCHEN in a kitchen or ldk room, or a living room laid out again (dining:false: no table): parallel to the run, centred in the free depth in front of the run: at least 1.20 m off the worktop (1.00 when tight) and at most 1.50 in a wide room, the rest left on the far side; the wing of an L keeps the same pass. Behind the island if there is one, sized to the room and the household (2.20 x 1.00 for 8-10 in a generous room, 1.80 x 0.90 for 6, 1.50 x 0.90 for 4) with 0.75-0.90 m clear round it, clear of the doors and of what is already there.
+THE DINING TABLE COMES WITH THE KITCHEN in a kitchen or ldk room, or a living room laid out again (dining:false: no table): parallel to the run, centred in the free depth in front of the run: at least 1.20 m off the countertop (1.00 when tight) and at most 1.50 in a wide room, the rest left on the far side; the wing of an L keeps the same pass. Behind the island if there is one, sized to the room and the household (2.20 x 1.00 for 8-10 in a generous room, 1.80 x 0.90 for 6, 1.50 x 0.90 for 4) with 0.75-0.90 m clear round it, clear of the doors and of what is already there.
 
 Stated in: `design_kitchen`.
 
 ## Rule 5
 
-HOW LONG THE RUN COMES OUT: by default what the program asks for plus two free worktop modules, capped to the free wall.
+HOW LONG THE RUN COMES OUT: by default what the program asks for plus two free countertop modules, capped to the free wall.
 
 Stated in: `design_kitchen`.
 

@@ -1,6 +1,6 @@
 ---
 name: remodel-a-plan
-description: Remodel an existing floor plan with the 4Lines connector. Use when the user describes, sketches or sends the plan of a flat or house that already exists and wants rooms joined, split, moved or resized, a kitchen opened to the living room, or a renovation drawn with what is demolished and what is new.
+description: Remodel an existing floor plan with the 4Lines connector. Use when the user describes, sketches or sends the plan of an apartment or house that already exists and wants rooms joined, split, moved or resized, a kitchen opened to the living room, or a renovation drawn with what is demolished and what is new.
 ---
 
 # Remodel a plan

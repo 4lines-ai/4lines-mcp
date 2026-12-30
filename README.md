@@ -4,7 +4,7 @@ Architectural floor plans, drawn to scale by your assistant. It lays out a home 
 
 Ask in your own words, in any language:
 
-- "Draw a 90 m2 flat with three bedrooms and two bathrooms."
+- "Draw a 90 m2 apartment with three bedrooms and two bathrooms."
 - "Furnish this bedroom." Or the kitchen, the bathroom, the living room.
 - "Open the kitchen to the living room, and show me what comes down and what is new."
 - "Is this plan any good?"
@@ -35,13 +35,14 @@ This plugin does not create or retouch images with AI. The plans follow design c
 
 | Skill | Use it when |
 |---|---|
-| `design-a-home` | The user wants a new flat or house: a room program, a total area, a footprint. |
+| `design-a-home` | The user wants a new apartment or house: a room program, a total area, a footprint. |
 | `furnish-a-room` | A room or a whole plan needs its kitchen, bathroom, bedroom or living room laid out. |
 | `remodel-a-plan` | The user describes or sends an existing plan and wants it changed. |
+| `draw-from-a-sketch` | The user sends a hand sketch, a photo or a picture of a plan and wants it drawn with its dimensions. |
 | `review-a-plan` | The user asks whether a plan works, or wants its problems found and fixed. |
 | `work-on-a-project` | The plan is saved in the user's 4Lines account: read it, edit it, add a floor, draw its sheets. |
 
-The first four keep the design rules in `references/`, word for word as the server states them. The same rules come back from the server with `get_capabilities` and a `topic` (`dwelling`, `kitchen`, `bathroom`, `bedroom`, `living`, `doors`, `furniture`).
+All but `work-on-a-project` keep the design rules they need in `references/`, word for word as the server states them. The same rules come back from the server with `get_capabilities` and a `topic` (`dwelling`, `kitchen`, `bathroom`, `bedroom`, `living`, `doors`, `furniture`).
 
 ## Install
 
@@ -91,7 +92,7 @@ The plugin runs nothing on your computer and stores nothing itself. It has no sc
 | An exported PDF or DXF file, and its link | 24 hours |
 | Changes to a saved plan | In its version history, for the periods of the account |
 | The permission you give on a saved plan, with the account and the application that has it | Until you revoke it, and about seven days more |
-| A pseudonymised fingerprint of the IP address, only to count requests against the usage limits | One hour or one day |
+| A pseudonymized fingerprint of the IP address, only to count requests against the usage limits | One hour or one day |
 | Technical logs of a 5% sample of requests: IP address, client, approximate location, address requested and result | Up to seven days |
 
 **Who else receives it.** Your assistant gets back the plan, its images and its links, under its own privacy policy. Cloudflare hosts the server, its database, its files and its logs. Clerk handles the sign-in and does not receive your plans. The layout engine is run by 4Lines. The data is not sold and is not used to build profiles.

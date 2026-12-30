@@ -1,6 +1,6 @@
 ---
 name: design-a-home
-description: Lay out a new flat or house with the 4Lines connector. Use when the user asks for a floor plan of a home from a room program, a number of bedrooms and bathrooms, a total area in m2 or a footprint, or wants alternative layouts of a dwelling to choose from.
+description: Lay out a new apartment or house with the 4Lines connector. Use when the user asks for a floor plan of a home from a room program, a number of bedrooms and bathrooms, a total area in m2 or a footprint, or wants alternative layouts of a dwelling to choose from.
 ---
 
 # Design a home

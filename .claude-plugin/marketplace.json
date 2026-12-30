@@ -1,6 +1,6 @@
 {
   "name": "4lines",
-  "description": "4Lines plugins: architectural floor plans drawn, furnished, remodelled and reviewed with the 4Lines connector.",
+  "description": "4Lines plugins: architectural floor plans drawn, furnished, remodeled and reviewed with the 4Lines connector.",
   "owner": { "name": "4Lines", "url": "https://4lines.ai" },
   "plugins": [
     {
