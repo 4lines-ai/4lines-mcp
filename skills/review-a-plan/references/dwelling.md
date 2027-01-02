@@ -50,7 +50,7 @@ Stated in: `apply_plan_json`.
 
 ## Rule 8
 
-validate_plan measures minimums; inspect layout and routes during editing with validate_plan (include_preview:true), describe_plan and measure, and show the user the finished plan with view_plan.
+validate_plan measures minimums; validate_plan (include_preview:true), describe_plan and measure show layout and routes during editing, and view_plan shows the user the finished plan.
 
 Stated in: `apply_plan_json`.
 
