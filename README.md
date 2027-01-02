@@ -46,13 +46,17 @@ All but `work-on-a-project` keep the design rules they need in `references/`, wo
 
 ## Install
 
+### Claude
+
+On claude.ai and in the Claude apps, connect 4Lines directly from the [Claude directory](https://claude.ai/directory/connectors/4lines). It works on any Claude plan, with nothing to configure.
+
 ### Claude Code
 
 ```
 /plugin install 4lines --marketplace 4lines-ai/4lines-mcp
 ```
 
-Or in two steps: `/plugin marketplace add 4lines-ai/4lines-mcp`, then `/plugin install 4lines@4lines`. Once it is listed in the Claude directory, it is added on claude.ai and in Cowork from there.
+Or in two steps: `/plugin marketplace add 4lines-ai/4lines-mcp`, then `/plugin install 4lines@4lines`.
 
 ### Codex
 
